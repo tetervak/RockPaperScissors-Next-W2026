@@ -3,6 +3,8 @@ import Link from "@mui/material/Link";
 import {useGame} from "@/app/context/GameContext";
 import { useRouter } from "next/navigation";
 import { Button } from "@mui/material";
+import HomeIcon from '@mui/icons-material/Home';
+import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 
 export default function GameEnd() {
     const router = useRouter();
@@ -28,11 +30,11 @@ export default function GameEnd() {
                     <span className="text-orange-400 italic ml-2">{gameData.gameResult}</span>
                 </p>
                 <p>
-                    <Button variant="contained" onClick={onPlayAgainClick}>Play Again</Button>
+                    <Button variant="contained" onClick={onPlayAgainClick}><ArrowBackIcon /> Play Again</Button>
                 </p>
                 <p>
                     <Link href="/">
-                        Home
+                        <HomeIcon /> Home
                     </Link>
                 </p>
             </main>

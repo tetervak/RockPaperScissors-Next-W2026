@@ -9,6 +9,7 @@ import RadioGroup from '@mui/material/RadioGroup';
 import FormControlLabel from '@mui/material/FormControlLabel';
 import FormControl from '@mui/material/FormControl';
 import FormLabel from '@mui/material/FormLabel';
+import CheckIcon from '@mui/icons-material/Check';
 
 export default function GameStart() {
 
@@ -37,8 +38,7 @@ export default function GameStart() {
                     </RadioGroup>
                 </FormControl>
 
-                <Button variant="contained" onClick={onClickPlay} >Play</Button>
-
+                <Button variant="contained" onClick={onClickPlay}>Play <CheckIcon /></Button>
                 <ul>
                     <li>
                         <Link href="/game-end">
@@ -51,7 +51,6 @@ export default function GameStart() {
                         </Link>
                     </li>
                 </ul>
-
             </main>
         </div>
     );
